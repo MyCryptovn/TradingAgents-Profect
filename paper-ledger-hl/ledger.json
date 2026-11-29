@@ -3313,11 +3313,14 @@
    "t0": 1795334136,
    "entry": 0.07655999999999999,
    "btc0": 59129.5,
-   "status": "open",
+   "status": "closed",
    "spread": 0.0005224660397073978,
    "scan": "01 FARTCOIN/USD direction=SHORT score=55.42 long_score=44.58 short_score=55.42 mtf_score=0.5542 vol24h=$2,858,305 spread=1.306 depth10bps=$43,452",
    "cfg": "hl-v7",
-   "src": "hyperliquid"
+   "src": "hyperliquid",
+   "exit": 0.0827,
+   "t1": 1795420536.0,
+   "move_pct": 8.02
   },
   {
    "id": "45008835995-CRV/USD",
@@ -3328,11 +3331,14 @@
    "t0": 1795341243,
    "entry": 0.18346,
    "btc0": 60777.5,
-   "status": "open",
+   "status": "closed",
    "spread": 0.0005450779461463901,
    "scan": "02 CRV/USD direction=LONG score=76.18 long_score=76.18 short_score=23.82 mtf_score=0.7618 vol24h=$2,467,614 spread=1.101 depth10bps=$32,501",
    "cfg": "hl-v7",
-   "src": "hyperliquid"
+   "src": "hyperliquid",
+   "exit": 0.18269,
+   "t1": 1795427643.0,
+   "move_pct": -0.42
   },
   {
    "id": "45008835995-BTC/USD",
@@ -3365,11 +3371,14 @@
    "t0": 1795341243,
    "entry": 798.4100000000001,
    "btc0": 60777.5,
-   "status": "open",
+   "status": "closed",
    "spread": 0.00012524893225288102,
    "scan": "04 ZEC/USD direction=LONG score=72.90 long_score=72.90 short_score=28.64 mtf_score=0.7290 vol24h=$169,161,117 spread=0.126 depth10bps=$141,080",
    "cfg": "hl-v7",
-   "src": "hyperliquid"
+   "src": "hyperliquid",
+   "exit": 800.89,
+   "t1": 1795427643.0,
+   "move_pct": 0.311
   },
   {
    "id": "45008835995-PUMP/USD",
@@ -3392,6 +3401,21 @@
    "reason": "TIME",
    "pnl_pct": 4.835,
    "mfe_pct": 8.121
+  },
+  {
+   "id": "46292700067-BTC/USD",
+   "symbol": "BTC/USD",
+   "pair": "BTC",
+   "action": "HOLD",
+   "raw": "HOLD",
+   "t0": 1795976899,
+   "entry": 60346.5,
+   "btc0": 60346.5,
+   "status": "open",
+   "spread": 1.6570969318850306e-05,
+   "scan": "01 BTC/USD direction=LONG score=61.63 long_score=61.63 short_score=38.37 mtf_score=0.6163 vol24h=$2,445,084,667 spread=0.167 depth10bps=$8,392,765",
+   "cfg": "hl-v7",
+   "src": "hyperliquid"
   }
  ]
 }
