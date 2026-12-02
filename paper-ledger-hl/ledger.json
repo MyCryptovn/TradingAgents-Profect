@@ -3429,12 +3429,17 @@
    "t0": 1796182720,
    "entry": 792.3199999999999,
    "btc0": 59644.5,
-   "status": "open",
+   "status": "closed",
    "spread": 0.00017669628432954662,
    "scan": "01 ZEC/USD direction=SHORT score=77.06 long_score=27.48 short_score=77.06 mtf_score=0.7706 vol24h=$307,788,252 spread=0.124 depth10bps=$162,834",
    "cfg": "hl-v7",
    "src": "hyperliquid",
-   "trough": 792.3199999999999
+   "trough": 792.3199999999999,
+   "exit": 816.0895999999999,
+   "t1": 1796198400,
+   "reason": "SL",
+   "pnl_pct": -3.638,
+   "mfe_pct": 0.416
   },
   {
    "id": "46800701012-INJ/USD",
