@@ -3433,7 +3433,8 @@
    "spread": 0.00017669628432954662,
    "scan": "01 ZEC/USD direction=SHORT score=77.06 long_score=27.48 short_score=77.06 mtf_score=0.7706 vol24h=$307,788,252 spread=0.124 depth10bps=$162,834",
    "cfg": "hl-v7",
-   "src": "hyperliquid"
+   "src": "hyperliquid",
+   "trough": 792.3199999999999
   },
   {
    "id": "46800701012-INJ/USD",
