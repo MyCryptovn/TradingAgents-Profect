@@ -82,13 +82,11 @@ Trả lời theo đúng cấu trúc sau, ngắn gọn nhưng đủ sâu về k�
 </yeu_cau_dau_ra>
 
 <ngu_canh_bo_sung>
-Hiện tại tôi đang chạy hệ thống Paper Trading với các đặc điểm:
-- Win rate khoảng 35%
-- Tổng PnL âm
-- Nhiều lệnh bị SL
-- Sample size còn nhỏ
-- Có log từ GitHub Actions và file decisions.json
-- Mục tiêu chính: Nâng cao chất lượng quyết định và cải thiện kết quả paper trading một cách có kiểm soát
-- Tôi muốn hệ thống có thể chạy hàng ngày với chi phí hợp lý và dễ theo dõi
+Hiện tại tôi đang chạy hệ thống Paper Trading tự động 24/7 trên VPS Ubuntu (Dba26) với kiến trúc:
+- Luồng lọc vi mô & vĩ mô: scripts/flow_gatekeeper.py (tích hợp BotProfiler lọc bẫy Stop-Hunt/Spoof/Wash và WavePositionGuard đo vị thế sóng 1h/4h/24h).
+- Luồng ra quyết định: scripts/tradingagents_paper.py (Hội đồng đa tác tử dùng Gemini API gói Miễn phí - giới hạn quota ngày reset lúc 15:00 giờ VN).
+- Luồng quản lý vị thế & thoát lệnh: scripts/watch_reversals.py (đòn bẩy 3x, Hard SL -6.0%, chốt hòa vốn tự động khi peak >= +2.5% về +0.35%, siết giveback 2.0% khi peak >= +6.0%).
+- Dữ liệu lưu trữ: file ledger.json, thư mục paper-ledger-hl/ và nhật ký systemd (hl-live, hl-watch) hiển thị qua giao diện web scripts/safe_web_custom.py.
+- Yêu cầu đặc biệt: Phải dùng Python thuần để tính toán thống kê trước nhằm tiết kiệm tối đa token Gemini Free Tier (chỉ gọi AI 1–2 lần/ngày vào lúc 14:45 trước khi reset quota), không dùng model trả phí bên ngoài, và xuất báo cáo trực tiếp ra giao diện web để tôi tự duyệt trước khi sửa code trên GitHub.
 </ngu_canh_bo_sung>
 </prompt>
